@@ -1,0 +1,56 @@
+{
+  "development": {
+    "username": "Fikir_sql",
+    "password": "12345678",
+    "database": "TaskManager",
+    "host": "localhost",
+    "port": 1433,
+    "dialect": "mssql",
+    "dialectOptions": {
+      "options": {
+        "encrypt": false,
+        "trustServerCertificate": true,
+        "instanceName": "SQLEXPRESS",
+        "connectTimeout": 30000,
+        "requestTimeout": 30000
+      }
+    },
+    "logging": true,
+    "define": {
+      "timestamps": true,
+      "underscored": false
+    }
+  },
+  "test": {
+    "username": "Fikir_sql",
+    "password": "12345678",
+    "database": "TaskManager_test",
+    "host": "localhost",
+    "port": 1433,
+    "dialect": "mssql",
+    "dialectOptions": {
+      "options": {
+        "encrypt": false,
+        "trustServerCertificate": true,
+        "instanceName": "SQLEXPRESS"
+      }
+    },
+    "logging": false
+  },
+  "production": {
+    "username": "Fikir_sql",
+    "password": "12345678",
+    "database": "TaskManager_prod",
+    "host": "localhost",
+    "port": 1433,
+    "dialect": "mssql",
+    "dialectOptions": {
+      "options": {
+        "encrypt": true,
+        "trustServerCertificate": false,
+        "instanceName": "SQLEXPRESS"
+      }
+    },
+    "logging": false
+  }
+}
